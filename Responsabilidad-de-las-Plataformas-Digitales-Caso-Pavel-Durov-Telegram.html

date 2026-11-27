@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 
@@ -15,7 +16,8 @@
   ========================== -->
   <link rel="stylesheet" href="../css/ui.css">
   <link rel="stylesheet" href="../css/blogs.css">
- <link rel="stylesheet" href="blogs.css">
+  <link rel="stylesheet" href="blogs.css">
+
   <!-- =========================
           SEO
   ========================== -->
@@ -24,10 +26,7 @@
     content="El caso de Pavel Durov y Telegram abre un debate sobre privacidad, libertad de expresión y responsabilidad de las plataformas digitales."
   >
 
-  <meta
-    name="author"
-    content="Dennis Palma"
-  >
+  <meta name="author" content="Dennis Palma">
 
   <!-- =========================
           OPEN GRAPH
@@ -49,7 +48,6 @@
     content="https://i.imgur.com/gGZezdz.png"
   >
 
-  <!-- Actualiza esta dirección cuando publiques el artículo -->
   <meta
     property="og:url"
     content="URL-DE-TU-ARTICULO"
@@ -58,10 +56,7 @@
   <!-- =========================
           TWITTER / X
   ========================== -->
-  <meta
-    name="twitter:card"
-    content="summary_large_image"
-  >
+  <meta name="twitter:card" content="summary_large_image">
 
   <meta
     name="twitter:title"
@@ -99,6 +94,47 @@
       alt="Pavel Durov y el debate sobre la responsabilidad de las plataformas digitales"
       class="destacada"
     >
+
+
+    <!-- =========================
+          INVITACIÓN AL PODCAST
+    ========================== -->
+    <section class="podcast-invitacion">
+
+      <h2>🎙️ ¿Prefieres escuchar este contenido?</h2>
+
+      <p>
+        También puedes conocer este tema a través del podcast
+        <strong>DΞNNIS+</strong>. Acompáñame en este episodio donde
+        analizamos el caso de Pavel Durov y Telegram, explorando
+        la privacidad, la libertad de expresión y la responsabilidad
+        de las plataformas digitales.
+      </p>
+
+      <p>
+        <strong>
+          Escucha el episodio y reflexiona conmigo sobre este tema.
+        </strong>
+      </p>
+
+      <p>
+        <a
+          href="https://open.spotify.com/episode/1HZZVYakKE26E1Z9EDF3vO"
+          class="btn-leer"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          🎧 Escuchar podcast en Spotify
+        </a>
+      </p>
+
+      <p>
+        <small>
+          DΞNNIS+ — Un espacio donde cada idea merece ser escuchada.
+        </small>
+      </p>
+
+    </section>
 
 
     <!-- =========================
@@ -686,4 +722,22 @@
             target="_blank"
             rel="noopener noreferrer"
           >
-            Le Monde — Información sobre la i
+            Le Monde — Información sobre la investigación
+            anunciada en Rusia en julio de 2026.
+          </a>
+        </li>
+
+      </ol>
+
+    </article>
+
+  </main>
+
+
+  <!-- =========================
+          HEADER JAVASCRIPT
+  ========================== -->
+  <script src="../JS/header.js"></script>
+
+</body>
+</html>
